@@ -44,17 +44,13 @@ projects.remote -> git.jakubgorsky.pl
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
-### `~ $ stats`
-
-```text
-repositories   45
-projects    8
-contributions  9 (last 12 months)
-```
-
 ### `~ $ contact`
 
 - <a href="https://github.com/jakubgorsky">GitHub</a><br>
 - <a href="https://www.linkedin.com/in/jakub-gorsky/">LinkedIn</a><br>
 - <a href="https://jakubgorsky.pl">Portfolio & About Me</a><br>
-- <a href="git.jakubgorsky.pl">Public git</a>
+- <a href="https://git.jakubgorsky.pl">Public git</a>
+
+```bash
+jack@github:~$ _
+```
