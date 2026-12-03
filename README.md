@@ -2,16 +2,17 @@
 <h3 align="center">Embedded Linux Engineer</h3>
 
 What am I currently working on:
-  - [ ] Codename: **AarchiX** - a custom Linux distribution for ARM and AMD64 CPUs based on Yocto. **Planned first release: Q1'25**
-  - [ ] Codename: **Odin** - a custom, modular utility for monitoring Linux server systemd units. **Planned first release: Q1'25**
-  - [ ] Logger - a fully customisable python3 logger. **Planned first release: Q2'25**
-  - [ ] Codename: **FetchIt** - modular shell fetching utility for git repositories with support for git repo tool, multi-repo projects and embedded submodules. **Planned first release: TBD**
-  - [ ] Financial tracker: a personal budgeting and finance app. **Planned first release: TBD**
+  - [ ] Codename: **ArchiX** - a custom Linux distribution for ARM CPUs based on Yocto. **Planned first release: Q4'27**. Due to it taking ages to build development needs to be postponed quite a bit.
+  - [ ] Codename: **Odin** - a custom, modular utility for monitoring Linux server systemd units. **Planned first release: Q2'27**
+  - [ ] vane-native: a fully customisable, tiny python3 logger. **Planned first release: Q1'27**. Currently available on PyPi at version 0.1.0a4.
+  - ~~[ ] Codename: **FetchIt** - modular shell fetching utility for git repositories with support for git repo tool, multi-repo projects and embedded submodules. **Planned first release: TBD**~~ < will get back to it once I have more time.
+  - ~~[ ] Financial tracker: a personal budgeting and finance app. **Planned first release: TBD**~~ < as above
   - [x] Microsoft Azure AZ-500 Certification (Microsoft Azure Security Technologies)
 
 ### About me:
 - ⌨️ Embedded Linux Engineer
-- 🏫 7th Term Cyber Sec student at Wroclaw University of Science and Techology
+- 🏫 2nd Year Master's in Business Management (Minor in Strategy Design)
+- 🏫 Cyber Security B.Eng. (Minor in Cyber Security in Networks)
 - 💻 Programmer
 - 🎮 Amateur sim racer in free time
 
